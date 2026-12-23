@@ -60,3 +60,7 @@ First playable version. Touch controls exist but have not been tested, and the d
 ## Credits
 
 Built with [Claude Code](https://claude.com/claude-code). This is an original homage. It is not affiliated with or endorsed by the owners of Duke Nukem, and it uses none of that game's code, art, audio or dialogue.
+
+## License
+
+[MIT](LICENSE)
