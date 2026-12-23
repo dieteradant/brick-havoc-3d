@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Brick Havoc 3D</title>
+<meta name="claude:search" content="Brick Havoc 3D is a playable retro first-person shooter in the style of mid-nineties Build-engine PC games such as Duke Nukem 3D. The player fights alien lizards through a neon street, bar, cinema, sewer and crash site, with a highly interactive world: light switches, toilets, pool table, jukebox, arcade cabinet, security cameras, breakable glass. 256-colour pixel look with status bar and chunky sprites.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<style>
+html,body{margin:0;height:100%;background:#000;color:#f0a020;overflow:hidden;font:16px/1.4 Impact,"Arial Black",sans-serif;touch-action:none;user-select:none;-webkit-user-select:none}
+body{display:grid;place-items:center}
+canvas{display:block;image-rendering:pixelated;outline:0;cursor:crosshair;grid-area:1/1}
+#load{grid-area:1/1;z-index:1;width:min(420px,80vw);text-align:center}
+#load h1{font-size:44px;line-height:1;margin:0 0 18px;font-style:italic;font-weight:400;color:#ffc040}
+#load p{margin:12px 0 0;color:#a8a090}
+#track{height:18px;border:2px solid #6a1408;background:#180604;padding:2px}
+#bar{height:100%;width:0;background:#e03010}
+#touch button{position:fixed;width:64px;height:64px;border-radius:50%;border:2px solid #f0a02099;background:#30100888;color:#ffd070;font:15px Impact,sans-serif}
+#touch [data-k=fire]{right:20px;bottom:90px;width:84px;height:84px}#touch [data-k=jump]{right:116px;bottom:70px}#touch [data-k=use]{right:112px;bottom:146px}#touch [data-k=gun]{right:28px;bottom:184px}#touch [data-k=menu]{right:12px;top:12px;width:52px;height:52px}
+</style>
+</head>
+<body>
+<canvas id="screen" tabindex="0" aria-label="Brick Havoc 3D game screen"></canvas>
+<div id="load"><h1>Brick Havoc 3D</h1><div id="track"><div id="bar"></div></div><p>Baking sprites like it's 1996</p></div>
+<div id="touch" hidden><button data-k="fire">Fire</button><button data-k="jump">Jump</button><button data-k="use">Use</button><button data-k="gun">Gun</button><button data-k="menu">Menu</button></div>
+<script src="js/palette.js"></script>
+<script src="js/textures.js"></script>
+<script src="js/forge.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/world.js"></script>
+<script src="js/render.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/game.js"></script>
+<script src="js/level1.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
