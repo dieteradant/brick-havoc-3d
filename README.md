@@ -6,7 +6,9 @@ A browser first-person shooter in the style of mid-nineties PC games, inspired b
 
 ## Play
 
-Download or clone the repo and open `index.html` in a desktop browser. There is nothing to install or build.
+**[Play it in your browser](https://dieteradant.github.io/brick-havoc-3d/)**. A desktop with a keyboard and mouse works best.
+
+To run it offline, download or clone the repo and open `index.html`. There is nothing to install or build.
 
 ## Controls
 
